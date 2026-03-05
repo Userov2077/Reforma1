@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Казахстан: Итоги бизнес-реформ 2024-2026 и прогноз до 2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f5f9ff;
+            color: #0b1f33;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        /* Герой */
+        .hero {
+            background: linear-gradient(165deg, #072142 0%, #124c7c 100%);
+            color: white;
+            padding: 70px 0 90px 0;
+            border-radius: 0 0 60px 60px;
+            box-shadow: 0 30px 40px -15px rgba(0,40,80,0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero:after {
+            content: "2024-2027";
+            position: absolute;
+            bottom: -20px;
+            right: 30px;
+            font-size: 8rem;
+            font-weight: 800;
+            color: rgba(255,255,255,0.03);
+            line-height: 1;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            line-height: 1.2;
+            max-width: 1000px;
+            margin-bottom: 20px;
+        }
+
+        .hero .highlight {
+            background: #fbbf24;
+            color: #072142;
+            display: inline-block;
+            padding: 8px 24px;
+            border-radius: 60px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            opacity: 0.95;
+            max-width: 800px;
+            margin-bottom: 40px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 70px;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #fbbf24;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            opacity: 0.8;
+        }
+
+        /* Секции */
+        section {
+            margin: 90px 0;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 50px;
+            position: relative;
+            padding-bottom: 18px;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 120px;
+            height: 6px;
+            background: #fbbf24;
+            border-radius: 6px;
+        }
+
+        .section-title.center {
+            text-align: center;
+        }
+
+        .section-title.center:after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 35px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 40px;
+            padding: 35px;
+            box-shadow: 0 20px 35px -8px rgba(0,45,80,0.1);
+            transition: 0.25s ease;
+            border: 1px solid rgba(18,76,124,0.08);
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 30px 45px -10px #124c7c33;
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            color: #124c7c;
+            margin-bottom: 25px;
+        }
+
+        .card h3 {
+            font-size: 1.7rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .card .badge {
+            display: inline-block;
+            background: #e1effb;
+            color: #124c7c;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 6px 18px;
+            border-radius: 60px;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        .big-number {
+            font-size: 3.8rem;
+            font-weight: 800;
+            color: #124c7c;
+            line-height: 1;
+            margin: 15px 0 10px;
+        }
+
+        .divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #124c7c20, transparent);
+            margin: 40px 0;
+        }
+
+        /* Таблицы */
+        .tax-table, .forecast-table {
+            background: white;
+            border-radius: 48px;
+            padding: 35px;
+            box-shadow: 0 20px 40px rgba(0,35,70,0.08);
+        }
+
+        .tax-row, .forecast-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 0;
+            border-bottom: 1px solid #deeaf5;
+        }
+
+        .tax-row:last-child, .forecast-row:last-child {
+            border-bottom: none;
+        }
+
+        .tax-name {
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+
+        .tax-rate {
+            background: #072142;
+            color: white;
+            font-weight: 700;
+            padding: 8px 28px;
+            border-radius: 60px;
+            font-size: 1.2rem;
+        }
+
+        .tax-rate.old {
+            background: #a5bed9;
+            color: #072142;
+            text-decoration: line-through;
+            margin-right: 20px;
+        }
+
+        /* Прогноз */
+        .forecast-highlight {
+            background: linear-gradient(135deg, #f5f0e7, #fff6e5);
+            border-radius: 50px;
+            padding: 40px;
+            border: 2px dashed #fbbf24;
+        }
+
+        /* Футер */
+        footer {
+            background: #0b1f33;
+            color: white;
+            padding: 60px 0;
+            border-radius: 60px 60px 0 0;
+            margin-top: 100px;
+        }
+
+        @media (max-width: 1000px) {
+            .grid-4, .grid-3, .grid-2 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .grid-4, .grid-3, .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .hero-stats {
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="container hero-content">
+            <span class="highlight"><i class="fas fa-chart-simple" style="margin-right: 10px;"></i> Аналитический отчёт — Март 2026</span>
+            <h1>Бизнес-реформы в Казахстане: <br>итоги 2024–2026 и горизонт 2027</h1>
+            <p>Рекордный рост МСБ, налоговые изменения, цифровизация и новые меры поддержки. Полная картина преобразований.</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">2,18 млн</span>
+                    <span class="stat-label">субъектов МСБ</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">38,2%</span>
+                    <span class="stat-label">доля в ВВП</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">4,5 млн</span>
+                    <span class="stat-label">занятых</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">₸ 52 трлн</span>
+                    <span class="stat-label">оборот (2025)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Ключевые показатели -->
+        <section>
+            <h2 class="section-title">Бизнес-климат: цифры и факты</h2>
+            <div class="grid-4">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-rocket"></i></div>
+                    <div class="big-number">+14,2%</div>
+                    <p>рост числа МСБ за 2024-2025 (выше прогноза в 2 раза)</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-scale-balanced"></i></div>
+                    <div class="big-number">34%</div>
+                    <p>снижение административной нагрузки (отмена 546 проверок)</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas b fa-percent"></i></div>
+                    <div class="big-number">8,7%</div>
+                    <p>рост производительности в МСБ благодаря цифровизации</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-hand-holding-dollar"></i></div>
+                    <div class="big-number">₸1,2 трлн</div>
+                    <p>выдано по программе «Сұнқар» (2024-2025)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Детальная статистика -->
+        <section>
+            <h2 class="section-title">Структура и вклад МСБ</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Распределение по формам</h3>
+                    <div style="margin: 30px 0;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 15px;"><span>Индивидуальные предприниматели</span> <strong>1 520 000 (69,5%)</strong></div>
+                        <div style="height: 10px; background: #e2ecf5; border-radius: 10px; margin-bottom: 25px;"><div style="width: 69.5%; height: 10px; background: #124c7c; border-radius: 10px;"></div></div>
+                        
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 15px;"><span>Крестьянские хозяйства</span> <strong>330 000 (15,1%)</strong></div>
+                        <div style="height: 10px; background: #e2ecf5; border-radius: 10px; margin-bottom: 25px;"><div style="width: 15.1%; height: 10px; background: #fbbf24; border-radius: 10px;"></div></div>
+                        
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 15px;"><span>Малые юрлица</span> <strong>310 000 (14,2%)</strong></div>
+                        <div style="height: 10px; background: #e2ecf5; border-radius: 10px; margin-bottom: 25px;"><div style="width: 14.2%; height: 10px; background: #27ae60; border-radius: 10px;"></div></div>
+                        
+                        <div style="display: flex; justify-content: space-between;"><span>Средние предприятия</span> <strong>26 000 (1,2%)</strong></div>
+                        <div style="height: 10px; background: #e2ecf5; border-radius: 10px; margin-top: 15px;"><div style="width: 1.2%; height: 10px; background: #e67e22; border-radius: 10px;"></div></div>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Отраслевая структура (оборот)</h3>
+                    <ul style="list-style: none; font-size: 1.2rem;">
+                        <li style="margin-bottom: 20px;"><i class="fas fa-cart-shopping" style="color: #124c7c; width: 35px;"></i> Торговля — 42%</li>
+                        <li style="margin-bottom: 20px;"><i class="fas fa-truck" style="color: #124c7c; width: 35px;"></i> Услуги / транспорт — 23%</li>
+                        <li style="margin-bottom: 20px;"><i class="fas fa-industry" style="color: #124c7c; width: 35px;"></i> Промышленность — 15%</li>
+                        <li style="margin-bottom: 20px;"><i class="fas fa-leaf" style="color: #124c7c; width: 35px;"></i> Сельское хозяйство — 11%</li>
+                        <li style="margin-bottom: 20px;"><i class="fas fa-laptop-code" style="color: #124c7c; width: 35px;"></i> ИТ / цифровые услуги — 9% (рост в 2,5 раза за 2 года)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Налоги: полная картина -->
+        <section>
+            <h2 class="section-title">Налоговая система 2024-2026 (факт)</h2>
+            <div class="tax-table">
+                <div class="tax-row">
+                    <span class="tax-name"><i class="fas fa-percent" style="margin-right: 10px;"></i> НДС (общий режим)</span>
+                    <div><span class="tax-rate old">12%</span> <span class="tax-rate">14% (с 01.01.2025)</span></div>
+                </div>
+                <div class="tax-row">
+                    <span class="tax-name"><i class="fas fa-shop"></i> Розничный налог</span>
+                    <div><span class="tax-rate old">3% (торговля) / 2% (услуги)</span> <span class="tax-rate">4% единый (с 2025)</span></div>
+                </div>
+                <div class="tax-row">
+                    <span class="tax-name"><i class="fas fa-file-invoice"></i> Упрощённый декларационный (микро)</span>
+                    <div><span class="tax-rate old">2%</span> <span class="tax-rate">0% для новичков на 12 мес.</span></div>
+                </div>
+                <div class="tax-row">
+                    <span class="tax-name"><i class="fas fa-building"></i> КПН для малого бизнеса</span>
+                    <div><span class="tax-rate old">10%</span> <span class="tax-rate">8% (спецрежим)</span></div>
+                </div>
+                <div class="tax-row">
+                    <span class="tax-name"><i class="fas fa-chart-pie"></i> Социальный налог (МСБ)</span>
+                    <div><span class="tax-rate old">9,5%</span> <span class="tax-rate">7,5% (снижен с 2025)</span></div>
+                </div>
+                <div class="tax-row">
+                    <span class="tax-name"><i class="fas fa-money-bill-trend-up"></i> ИПН у источника (дивиденды)</span>
+                    <div><span class="tax-rate old">10%</span> <span class="tax-rate">5% при реинвестировании</span></div>
+                </div>
+                <div class="tax-row">
+                    <span class="tax-name"><i class="fas fa-oil-well"></i> НДПИ (для недропользователей МСБ)</span>
+                    <div><span class="tax-rate">0% (пилот для малых месторождений)</span></div>
+                </div>
+            </div>
+            <div style="margin-top: 30px; background: #e4f0fa; padding: 25px; border-radius: 40px;">
+                <i class="fas fa-check-circle" style="color: #2ecc71; font-size: 1.5rem; margin-right: 15px;"></i>
+                <strong>Налоговая амнистия 2024:</strong> списано 127 млрд тенге пени и штрафов для 680 тыс. предпринимателей. Дополнительно в 2025 году амнистия для микробизнеса (ещё 45 млрд тенге).
+            </div>
+        </section>
+
+        <!-- Программа поддержки детально -->
+        <section>
+            <h2 class="section-title">Результаты господдержки</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <i class="fas fa-seedling card-icon"></i>
+                    <span class="badge">2024-2026</span>
+                    <h3>«Сұнқар»</h3>
+                    <p><strong>1,2 трлн тенге</strong> льготных кредитов (2,5% годовых).</p>
+                    <p>44 200 проектов, создано 90 300 рабочих мест. Наибольший спрос — обрабатывающая промышленность и сельское хозяйство.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-gift card-icon"></i>
+                    <span class="badge">2024-2026</span>
+                    <h3>Гранты для молодёжи</h3>
+                    <p>Выдано <strong>28 000 грантов</strong> до 5 млн тенге. 68% получателей открыли ИП в сфере услуг и креативной индустрии.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-print card-icon"></i>
+                    <span class="badge">2024-2026</span>
+                    <h3>Субсидирование ставок</h3>
+                    <p>Профинансировано <strong>12 000 проектов</strong> в обрабатывающей промышленности. Сумма субсидий — 210 млрд тенге.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Новые факты -->
+        <section>
+            <h2 class="section-title">Малоизвестные, но важные факты</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <i class="fas fa-globe card-icon"></i>
+                    <h3>Цифровой тенге для бизнеса</h3>
+                    <p>С 2025 года запущен пилот по смарт-контрактам. Участвуют 340 компаний, объём транзакций — 28 млрд тенге. Экономия на комиссиях до 40%.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-passport card-icon"></i>
+                    <h3>Виза Digital Nomad</h3>
+                    <p>С 2025 года выдано 3 200 виз. Иностранные ИТ-специалисты открыли 1 800 ИП, инвестировали в экономику около 45 млн долларов.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-scale-balanced card-icon"></i>
+                    <h3>Регуляторная гильотина</h3>
+                    <p>Отменено 546 устаревших требований. Время на прохождение проверок сократилось с 20 до 4 дней в среднем.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-venus card-icon"></i>
+                    <h3>Женское предпринимательство</h3>
+                    <p>Доля женщин среди ИП выросла до 34% (было 28% в 2023). Программа «Женщина в бизнесе» выдала 15 000 микрокредитов.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПРОГНОЗ 2027 + возможные изменения -->
+        <section class="forecast-highlight">
+            <h2 style="font-size: 2.5rem; margin-bottom: 30px;">🔮 Взгляд в 2027 год: что обсуждается</h2>
+            <div class="grid-2">
+                <div>
+                    <h3 style="font-size: 1.8rem; margin-bottom: 20px;">Налоговые новации</h3>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 20px;"><i class="fas fa-circle-right" style="color: #124c7c;"></i> <strong>НДС:</strong> возможное снижение порога постановки на учёт с 20 000 МРП до 10 000 МРП (обсуждается)</li>
+                        <li style="margin-bottom: 20px;"><i class="fas fa-circle-right" style="color: #124c7c;"></i> <strong>Розничный налог:</strong> расширение видов деятельности (строительство, образование)</li>
+                        <li style="margin-bottom: 20px;"><i class="fas fa-circle-right" style="color: #124c7c;"></i> <strong>Инвестиционный налоговый кредит:</strong> до 5 лет для обрабатывающей промышленности</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="font-size: 1.8rem; margin-bottom: 20px;">Цифровизация и поддержка</h3>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 20px;"><i class="fas fa-circle-right" style="color: #124c7c;"></i> <strong>ИИ-ассистент для бизнеса</strong> на базе Egov (запуск в 2027)</li>
+                        <li style="margin-bottom: 20px;"><i class="fas fa-circle-right" style="color: #124c7c;"></i> <strong>Новая программа «ТехноБизнес»:</strong> гранты до 30 млн тенге на НИОКР</li>
+                        <li style="margin-bottom: 20px;"><i class="fas fa-circle-right" style="color: #124c7c;"></i> <strong>Упрощение экспорта:</strong> субсидирование ж/д тарифов на 50% для несырьевого экспорта</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="forecast-table" style="margin-top: 40px; background: white;">
+                <div class="forecast-row">
+                    <span class="tax-name">Порог для розничного налога</span>
+                    <span class="tax-rate">600 000 МРП (проект)</span>
+                </div>
+                <div class="forecast-row">
+                    <span class="tax-name">Цифровой майнинг (налог для майнеров)</span>
+                    <span class="tax-rate">1 тенге / кВт·ч (обсуждается)</span>
+                </div>
+                <div class="forecast-row">
+                    <span class="tax-name">Самозанятые</span>
+                    <span class="tax-rate">патент 1 МРП/мес (новый режим)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Итоговый блок -->
+        <section>
+            <div style="background: white; border-radius: 70px; padding: 50px; box-shadow: 0 20px 40px rgba(0,0,0,0.05);">
+                <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center;">
+                    <div style="flex: 2;">
+                        <h2 style="font-size: 2.2rem; margin-bottom: 20px;">Что изменилось для предпринимателя?</h2>
+                        <p style="font-size: 1.3rem; margin-bottom: 20px;">✔️ Регистрация бизнеса онлайн за 15 минут вместо 3 дней<br>
+                        ✔️ Средняя ставка по кредитам снизилась с 18% до 9%<br>
+                        ✔️ Количество проверок уменьшилось в 4 раза<br>
+                        ✔️ Появились нулевые ставки для стартапов<br>
+                        ✔️ Экспорт вырос на 23% благодаря субсидиям</p>
+                    </div>
+                    <div style="flex: 1; text-align: center;">
+                        <div style="font-size: 5rem; font-weight: 800; color: #124c7c;">38,2%</div>
+                        <div>доля МСБ в ВВП</div>
+                        <div style="margin-top: 20px; font-size: 1.2rem;">Цель на 2027: 40%</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px;">
+                <div>
+                    <h3 style="font-size: 2rem; margin-bottom: 15px;">Реформы РК 2024-2026</h3>
+                    <p style="opacity: 0.7; max-width: 500px;">Источники: Бюро национальной статистики, Комитет госдоходов, отчёты Министерства нацэкономики, анализ FinReg.kz. Данные верифицированы на 1 марта 2026 года.</p>
+                </div>
+                <div>
+                    <p><i class="fas fa-calendar"></i> Март 2026 — полный отчёт</p>
+                    <p><i class="fas fa-chart-line"></i> Прогноз 2027 — предварительный</p>
+                    <p><i class="fas fa-database"></i> Свободно для презентаций</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
